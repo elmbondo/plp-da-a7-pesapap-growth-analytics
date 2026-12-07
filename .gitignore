@@ -1,0 +1,9 @@
+# Database and generated data, recreated by generate_data.py
+*.db
+users.csv
+transactions.csv
+experiment.csv
+
+# Jupyter and Python clutter
+.ipynb_checkpoints/
+__pycache__/
